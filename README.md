@@ -81,7 +81,7 @@ The settings are kept for your next sessions. The character moves a whole frame 
 
 - **Between turns** the character, in a knitted hat and a striped scarf, chases a small orange spark along a snowy track. A snowflake lands on the spark, which draws in, swells, and sneezes it off, spraying sparks at the character, who blinks. The character runs after the spark, puffs in the cold, pounces and misses while the spark darts home trailing sparks. While the character slides back across the ice with its arms out and waves to a snowman on the way, the spark dives into the snow and hides, stirring now and then, until it pops out as the character gets home. Together again, they play: a snowflake comes down onto the spark, which bounces it up off its top three times, higher each time, until the last bounce lands it on the character's hat, where it melts. Its footprints melt slowly in the snow.
 - **When you send a prompt** it comes up out of the prompt box as a paper plane. The character catches it, unfolds it and reads it, then meets it by how it sounds, in English or in Arabic:
-  - *thanks or praise* (thanks, great job, شكراً, ممتاز): it blushes and dances from side to side, a heart over its head;
+  - *thanks or praise* (thanks, great job, شكراً, ممتاز, ما قصرت, ما تقصر): it blushes and dances from side to side, a heart over its head;
   - *a hurry* (urgent, ASAP, عاجل, بسرعة): it starts with a `!` and a bead of sweat, and the whole band works faster for that turn, sweating on;
   - *a question*: it scratches its head under a `?` before it gets to work.
 - **While Claude works** the character acts out what Claude is doing, and the spark whirls and glows beside it.
@@ -156,7 +156,7 @@ Every picture here is the mod's own drawing: the band and the backdrop exactly a
 
 تصعد رسالتك من صندوق الكتابة طائرةً ورقية، فتلتقطها الشخصية وتفتحها وتقرأها، ثم تتفاعل معها بحسب نبرتها، بالعربية أو بالإنجليزية:
 
-- **الشكر أو الثناء** (شكراً، ممتاز، thanks): تحمرّ خجلاً وترقص يميناً ويساراً وفوقها قلب.
+- **الشكر أو الثناء** (شكراً، ممتاز، ما قصرت، ما تقصر، thanks): تحمرّ خجلاً وترقص يميناً ويساراً وفوقها قلب.
 - **الاستعجال** (عاجل، بسرعة، ASAP): تنتفض بعلامة «!» وتتطاير منها قطرة عرق، ويعمل الشريط كله أسرع طوال ذلك الدور.
 - **السؤال**: تحكّ رأسها تحت «؟» قبل أن تبدأ العمل.
 
