@@ -12,6 +12,12 @@ const THANKS = [
   /(شكر|مشكور|تسلم|يعطيك العافيه|جزاك الله|بارك الله)/,
 ]
 
+// Thanks that only a whole prompt gives: «ما قصرت» and «ما تقصر», alone, sworn by
+// «والله», calling the person by a name of a word or two, and closed by any marks or
+// emoji but a question mark. Inside a longer one they may only say a thing was not
+// shortened.
+const THANKS_ALONE = [/^ما ?(قصرت(ي|وا|و|م)?|تقصر(ون)?)( والله)?( يا( [^\s!.،,؟?]+){1,2})?[^\p{L}\p{N}؟?]*$/u]
+
 // Words of praise, which a short prompt is, and a long one may only mention.
 const PRAISE = [
   /\b(great|nice|awesome|perfect|amazing|excellent|brilliant|well done|good job|love it)\b/,
@@ -67,7 +73,7 @@ export function toneOf(text: string): Tone {
   if (has(URGENT)) {
     return 'urgent'
   }
-  if (plain.length <= SHORT && (has(THANKS) || has(PRAISE))) {
+  if (has(THANKS_ALONE) || (plain.length <= SHORT && (has(THANKS) || has(PRAISE)))) {
     return 'thanks'
   }
   if (/[?؟][^\s?؟]{0,3}$/.test(plain) || has(QUESTION)) {

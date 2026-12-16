@@ -2,6 +2,10 @@
 
 Each version of Winter, newest first, with the day it was made.
 
+## Unreleased
+
+- «ما قصرت» and «ما تقصر» are read as thanks when they are the whole prompt, and not when they shorten a thing or ask why.
+
 ## 1.0.0 · 2026-11-20
 
 - The gold master.
