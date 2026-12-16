@@ -1411,6 +1411,28 @@ test('a prompt is read for thanks, a hurry or a question, in English and in Arab
   expect(toneOf('please fix this ASAP, thanks')).toBe('urgent')
 })
 
+test('«ما قصرت» and «ما تقصر» are thanks as a whole prompt, and not when they shorten a thing or ask why', () => {
+  for (const text of [
+    'ما قصرت',
+    'ما قصّرت',
+    'ماقصرت',
+    'ما قصرتي',
+    'ما قصرتوا',
+    'ما قصرتم',
+    'ما قصرت يا غالي',
+    'ما تقصر',
+    'ما تقصر يا غالي',
+  ]) {
+    expect([text, toneOf(text)]).toEqual([text, 'thanks'])
+  }
+  for (const text of ['ما قصرت الملف', 'ما تقصر النص']) {
+    expect([text, toneOf(text)]).toEqual([text, 'plain'])
+  }
+  for (const text of ['ليش ما قصرت', 'ليش ما قصرت؟', 'ليش ما قصرت النص']) {
+    expect([text, toneOf(text)]).toEqual([text, 'question'])
+  }
+})
+
 test('a prompt comes up as a paper plane, and the character meets it by how it sounds', () => {
   const opened: Partial<Record<Tone, number>> = {}
 
