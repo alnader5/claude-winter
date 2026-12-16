@@ -12,9 +12,11 @@ const THANKS = [
   /(شكر|مشكور|تسلم|يعطيك العافيه|جزاك الله|بارك الله)/,
 ]
 
-// Thanks that only a whole prompt gives: «ما قصرت» and «ما تقصر», alone or calling the
-// person by name. Inside a longer one they may only say a thing was not shortened.
-const THANKS_ALONE = [/^ما ?(قصرت(ي|وا|م)?|تقصر)( يا [^\s!.،,]+)?[\s!.،,]*$/]
+// Thanks that only a whole prompt gives: «ما قصرت» and «ما تقصر», alone, sworn by
+// «والله», calling the person by a name of a word or two, and closed by any marks or
+// emoji but a question mark. Inside a longer one they may only say a thing was not
+// shortened.
+const THANKS_ALONE = [/^ما ?(قصرت(ي|وا|و|م)?|تقصر(ون)?)( والله)?( يا( [^\s!.،,؟?]+){1,2})?[^\p{L}\p{N}؟?]*$/u]
 
 // Words of praise, which a short prompt is, and a long one may only mention.
 const PRAISE = [

@@ -1422,13 +1422,19 @@ test('«ما قصرت» and «ما تقصر» are thanks as a whole prompt, and 
     'ما قصرت يا غالي',
     'ما تقصر',
     'ما تقصر يا غالي',
+    'ما قصرت ❤️',
+    'ما قصرت 🌹',
+    'ما قصرت والله',
+    'ما قصرت يا بو خالد',
+    'ما قصرتو',
+    'ما تقصرون',
   ]) {
     expect([text, toneOf(text)]).toEqual([text, 'thanks'])
   }
-  for (const text of ['ما قصرت الملف', 'ما تقصر النص']) {
+  for (const text of ['ما قصرت الملف', 'ما تقصر النص', 'ما قصرت 3 ملفات', 'ما قصرت والله الملف']) {
     expect([text, toneOf(text)]).toEqual([text, 'plain'])
   }
-  for (const text of ['ليش ما قصرت', 'ليش ما قصرت؟', 'ليش ما قصرت النص']) {
+  for (const text of ['ليش ما قصرت', 'ليش ما قصرت؟', 'ليش ما قصرت النص', 'ما قصرت؟', 'ليش ما تقصر']) {
     expect([text, toneOf(text)]).toEqual([text, 'question'])
   }
 })
